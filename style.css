@@ -1,0 +1,50 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  /* overflow: hidden; */
+}
+.sec1_container,
+.sec2_container {
+  height: 100dvh;
+  width: 100dvw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.image_container {
+  height: 400px;
+  width: 300px;
+  background-color: gray;
+  margin-bottom: 20px;
+}
+.image {
+  height: 100%;
+  width: 100%;
+}
+.next_btn,
+.next_btn2 {
+  height: 40px;
+  width: 100px;
+  cursor: pointer;
+}
+/* FOR SECTION TWO */
+.images_container {
+  height: 400px;
+  width: 300px;
+  background-color: rgb(209, 6, 6);
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+.images_container_sub {
+  display: flex;
+  transition: transform 0.3s ease-in-out;
+}
+.sec_img {
+  height: 400px;
+  width: 300px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
